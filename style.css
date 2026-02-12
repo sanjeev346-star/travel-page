@@ -1,0 +1,61 @@
+
+body{
+margin:0;
+font-family:Verdana;
+}
+
+.sidebar{
+width:200px;
+background:#1e293b;
+height:100vh;
+position:fixed;
+padding:20px;
+color:white;
+}
+
+.sidebar a{
+display:block;
+color:white;
+margin:15px 0;
+text-decoration:none;
+}
+
+.main{
+margin-left:220px;
+padding:20px;
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1493558103817-58b2924bce98");
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+}
+
+.row-card{
+display:flex;
+background:#f1f5f9;
+margin:15px 0;
+border-radius:10px;
+overflow:hidden;
+}
+
+.row-card img{
+width:200px;
+object-fit:cover;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td,th{
+border:1px solid gray;
+padding:10px;
+text-align:center;
+}
